@@ -61,4 +61,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
